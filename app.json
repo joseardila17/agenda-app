@@ -24,7 +24,6 @@
       },
       "edgeToEdgeEnabled": true,
       "permissions": [
-        "android.permission.POST_NOTIFICATIONS",
         "android.permission.POST_NOTIFICATIONS"
       ],
       "predictiveBackGestureEnabled": false
